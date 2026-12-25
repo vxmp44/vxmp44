@@ -5,7 +5,7 @@ Je me spécialise progressivement vers la **cybersécurité défensive (Analyste
 DevSecOps**.
 
 Actuellement, je consolide mes fondamentaux en **administration Linux**, **scripting Bash**, **algorithmique (C /     
-Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle et **TryHackMe**.
+Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle et **hack the box**.
 
 ---
 
@@ -25,7 +25,7 @@ Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14)       
+![Hackthebox](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=hachthebox&logoColor=88CC14)       
 
 ---
 

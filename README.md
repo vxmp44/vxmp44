@@ -31,5 +31,4 @@ Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle
 
 ## Contact
 
-inkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](COLLE_TO
-N_LIEN_LINKEDIN_ICI)
+[LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mael-ponchateau-vasseur-181a92409/)

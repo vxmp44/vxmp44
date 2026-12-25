@@ -25,7 +25,7 @@ Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Hackthebox](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=hachthebox&logoColor=88CC14)       
+![Hackthebox](https://img.shields.io/badge/Hackthebox-212C42?style=for-the-badge&logo=hachthebox&logoColor=88CC14)       
 
 ---
 

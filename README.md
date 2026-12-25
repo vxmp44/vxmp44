@@ -1,3 +1,5 @@
+## Bonjour, je suis Maël 👋 
+
 Étudiant en **1re année de BUT Informatique** à l'IUT du Littoral Côte d'Opale (Calais).  
 Je me spécialise progressivement vers la **cybersécurité défensive (Analyste SOC)** et la **Sécurité Cloud /          
 DevSecOps**.

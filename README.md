@@ -7,19 +7,6 @@ Python)** et **bases de données SQL**, tout en pratiquant sur machine virtuelle
 
 ---
 
-## Projets mis en avant
-
-| Projet | Description | Stack |
-|---|---|---|
-| **[Linux & SOC Scripts](https://github.com/vxmp44)** | Scripts Bash d'administration serveur et détection de        
-tentatives Brute-Force SSH dans les logs | `Bash` `Linux` `SSH` |
-| **[MUSEUM 2046 — Nuit de l'Info](https://vxmp44.github.io/Nuit_info_museum/)** | Application web interactive        
-réalisée en équipe lors du défi national de la Nuit de l'Info | `HTML` `CSS` `JS` |
-| **[Yoga Campus — SAÉ Web](https://vxmp44.github.io/yoga-campus/)** | Conception et déploiement d'un site web complet
-en équipe universitaire | `HTML` `CSS` `Git` |
-
----
-
 ## Compétences & Environnement
 
 **Langages & Bases de données**
